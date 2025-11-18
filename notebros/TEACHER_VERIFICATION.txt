@@ -1,0 +1,34 @@
+Notebros — Teacher Verification Document
+
+Tool name: Notebros (StudyAid Classroom Edition)
+Version: 1.0
+Hosting recommendation: Netlify Drop (static site hosting) — HTTPS link provided after upload.
+
+Purpose:
+- Browser-based study aid for students to summarize and organize notes.
+- Students paste or type lecture text (no microphone required under school policy).
+
+Security & Privacy:
+- Runs entirely in the user's browser (client-side).
+- NO data is sent to any external server by the app.
+- NO analytics, NO tracking, NO cookies.
+- Auto-save is local only (localStorage) and can be cleared by the user.
+- No third-party libraries or external APIs used.
+
+Compliance:
+- FERPA-safe (no student data leaves the browser)
+- COPPA-safe (no collection of children's personal information)
+- CIPA-friendly (educational content only)
+
+What it does:
+- Generates local summaries (rule-based)
+- Highlights top keywords and allows manual keyword addition
+- Produces study task cards and bullet lists
+- Allows download/export of notes as a .txt file
+
+IT/Teacher notes:
+- Please review at the provided HTTPS URL and whitelist if acceptable.
+- No backend, no server-side components, no database usage.
+- If you need a signed or reviewed copy of the source code, the project folder is provided.
+
+Contact: Provide this to your teacher/IT and include student name requesting whitelist.
